@@ -1,0 +1,5 @@
+*
+!.gitignore
+!report_images/
+!report_images/.gitkeep
+!report_videos/.gitkeep
